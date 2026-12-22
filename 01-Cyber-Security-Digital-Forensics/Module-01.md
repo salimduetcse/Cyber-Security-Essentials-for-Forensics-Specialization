@@ -1,10 +1,10 @@
 # What is digital forensics
 
-    Computer or Digital forensics involves obtaining and analysing digital information for use as evidence in civil, criminal, or administrative cases. 
+Computer or Digital forensics involves obtaining and analysing digital information for use as evidence in civil, criminal, or administrative cases. 
 
 # Digital Forensics Process
 
-    The Digital Forensics Process is a systematic approach to identifying, collecting, preserving, examining, analyzing, and presenting digital evidence. It helps investigators discover digital evidence while maintaining its integrity and admissibility for legal proceedings.
+The Digital Forensics Process is a systematic approach to identifying, collecting, preserving, examining, analyzing, and presenting digital evidence. It helps investigators discover digital evidence while maintaining its integrity and admissibility for legal proceedings.
 
 1. Digital Forensics Lifecycle
 
