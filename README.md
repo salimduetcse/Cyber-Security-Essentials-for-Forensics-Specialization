@@ -31,9 +31,9 @@ The purpose of this repository is to develop foundational and practical knowledg
 
 | Directory | Description |
 |---|---|
-| [01-Cyber-Security-Digital-Forensics](./01-Cyber-Security-Digital-Forensics/) | Digital forensics fundamentals, investigation methodologies, evidence collection, and forensic analysis. |
-| [02-Cyber-Security-Mobile-Security](./02-Cyber-Security-Mobile-Security/) | Mobile operating systems, mobile security, mobile evidence, malware, and application security. |
-| [03-Cyber-Security-Application-of-AI](./03-Cyber-Security-Application-of-AI/) | AI/ML concepts, malware analysis, network anomalies, and adversarial threats. |
+| [01-Cyber-Security-Digital-Forensics](./01-Cyber-Security-Digital-Forensics/) | Digital forensics fundamentals, investigation methodologies, evidence collection, and forensic analysis.|
+| [02-Cyber-Security-Mobile-Security](./02-Cyber-Security-Mobile-Security/) | Mobile operating systems, mobile security, mobile evidence, malware, and application security.|
+| [03-Cyber-Security-Application-of-AI](./03-Cyber-Security-Application-of-AI/)| AI/ML concepts, malware analysis, network anomalies, and adversarial threats.|
 
 ## Key Topics
 
@@ -52,9 +52,10 @@ The purpose of this repository is to develop foundational and practical knowledg
 - Cybersecurity Investigation
 - Legal and Ethical Standards
 
-## Disclaimer
-
+### Disclaimer
 This repository is maintained for personal educational and knowledge-sharing purposes.
+
+
 All course materials, content, trademarks, and intellectual property belong to their respective owners. This repository contains my personal learning notes, practical exercises, and interpretations of the course topics. It is not intended to redistribute copyrighted course materials.
 ---
 
