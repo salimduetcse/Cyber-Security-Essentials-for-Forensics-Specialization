@@ -84,3 +84,33 @@ Step 7: Presentation / Reporting
 | [Wireshark](https://www.wireshark.org/) | Network traffic analysis. |
 | [Volatility](https://volatilityfoundation.org/) | Memory forensics. |
 | [ExifTool](https://exiftool.org/) | Metadata extraction and analysis. |
+
+# Types of digital forensics investigations
+
+- Criminal investigations
+
+
+- Civil investigations
+
+| No. | Type | Primary Evidence | Example Tools / Technologies |
+|:---:|---|---|---|
+| 1 | Computer Forensics | Hard disks, files, operating system artifacts | Autopsy, FTK Imager |
+| 2 | Mobile Forensics | Smartphones, SMS, calls, app data | Cellebrite, MOBILedit |
+| 3 | Network Forensics | Network packets, traffic, logs | Wireshark, Zeek |
+| 4 | Database Forensics | Transaction logs, audit trails, database records | Oracle, SQL Server |
+| 5 | Memory Forensics | RAM, running processes, memory artifacts | Volatility |
+| 6 | Cloud Forensics | Cloud logs, virtual machines, storage | AWS CloudTrail, Azure Monitor |
+| 7 | Email Forensics | Email headers, messages, attachments | Autopsy, email analysis tools |
+| 8 | Malware Forensics | Malicious files, executable behavior | Ghidra, IDA, Cuckoo Sandbox |
+| 9 | IoT Forensics | Smart devices, sensor data, device logs | Wireshark, firmware analysis tools |
+| 10 | Multimedia Forensics | Images, audio, and video | ExifTool, Amped FIVE |
+
+
+# NIST Guidelines for Digital Evidence Acquisition
+
+- physical data copy – copying the entire drive 
+- logical data copy – copy of a disk partition 
+- data acquisition format – for cross-platform and cross-application analysis purposes. 
+The format ranges from raw data to vendor-specific proprietary. 
+- command-line and graphical user interface acquisition – for efficiency and usability purposes 
+- remote, live, and memory access – physical and remote sites using Accessdata and Encase with dd command.
